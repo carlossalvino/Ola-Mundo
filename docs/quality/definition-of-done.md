@@ -13,5 +13,10 @@ Uma funcionalidade só está pronta quando:
 - [ ] `traceability.md` atualizado (nenhum elo quebrado);
 - [ ] segurança avaliada; segredos só em `.env`; dados reais fora do git;
 - [ ] observabilidade adicionada quando necessária;
+- [ ] **auditor mecânico verde** (`scripts/auditar.sh`; `scripts/verify.sh` roda tudo): 0 requisito/teste/código órfão, 0 suposição `ASSUM-*`/`Q-*`
+      aberta, histórico de spec íntegro (`docs/auditoria.md`);
+- [ ] **verificação viva pós-gate**: comportamento confirmado na **aplicação rodando**
+      (navegador/MCP), não só no relatório de testes (§27.3);
+- [ ] todo critério de aceite é **mensurável** (número/padrão, não "rápido") (§20.15);
 - [ ] resumo do diff apresentado; riscos e decisões registrados;
 - [ ] veredito final: "PRONTO PARA REVISÃO" ou "PRECISA DE DECISÃO HUMANA: <motivo>".

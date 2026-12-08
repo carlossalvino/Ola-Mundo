@@ -1,6 +1,7 @@
 # language: pt
 Funcionalidade: [nome da funcionalidade]
 
+  # Cada cenário cita o REQ/RULE de origem em uma tag, ex.: @REQ-DOM-001
   Regra: [regra de negócio em linguagem do domínio]
 
     Cenário: [caminho feliz]
