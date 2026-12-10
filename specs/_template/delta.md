@@ -12,7 +12,9 @@
 [O que passa a acontecer.]
 
 ## Critérios de aceitação
-- **ACC-001** — Dado ... quando ... então ...
+- **ACC-[MUDANÇA]-001** — Dado ... quando ... então ...
+
+> ID único no projeto (ex.: `ACC-LOGIN-001`) e citado no teste: `scripts/auditar.sh` confere os dois.
 
 ## Fora do escopo
 - [...]
